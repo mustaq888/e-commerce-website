@@ -14,9 +14,9 @@
 }
 
 
-$pink: #e84393;
+$pink: #d12bb6;
 $black: #333;
-$white: #fff;
+$white: #ffffff;
 $light-color: #666;
 $light-bg: #eee;
 $border: .2rem solid $black;
@@ -94,7 +94,7 @@ section {
     top:0; left:0; right:0;
     z-index: 1000;
     background: $white;
-    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.1);
     display: flex;
     align-items: center;
     padding:0 9%;

@@ -24,7 +24,7 @@ section {
 
 .heading {
   text-align: center;
-  background: #e84393;
+  background: #5a0101;
 }
 .heading h1 {
   font-size: 3rem;
@@ -64,7 +64,7 @@ section {
 }
 .btn:hover {
   background: #333;
-  color: #fff;
+  color: #0a0a0a;
 }
 
 
@@ -74,7 +74,7 @@ section {
   left: 0;
   right: 0;
   z-index: 1000;
-  background: #fff;
+  background: #ffffff;
   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
   display: flex;
   align-items: center;
@@ -82,7 +82,7 @@ section {
 }
 .header .logo {
   font-size: 2.5rem;
-  color: #333;
+  color: #000000;
   font-weight: bolder;
   margin-right: auto;
 }
@@ -98,18 +98,18 @@ section {
 }
 .header .navbar ul li a {
   font-size: 1.7rem;
-  color: #666;
+  color: #0b0000;
   padding: 2rem;
   display: block;
 }
 .header .navbar ul li a:hover {
-  background: #eee;
+  background: #f5f2f2;
 }
 .header .navbar ul li ul {
   position: absolute;
   left: 0;
   width: 20rem;
-  background: #fff;
+  background: #ffffff;
   display: none;
 }
 .header .navbar ul li ul li {
@@ -124,7 +124,7 @@ section {
 }
 .header .icons div:hover,
 .header .icons a:hover {
-  color: #e84393;
+  color: #4c0404;
 }
 .header .search-form {
   position: absolute;
@@ -132,7 +132,7 @@ section {
   left: 0;
   right: 0;
   border-top: 0.2rem solid #333;
-  background: #fff;
+  background: #ffffff;
   height: 6rem;
   display: flex;
   align-items: center;
@@ -156,7 +156,7 @@ section {
   cursor: pointer;
 }
 .header .search-form label:hover {
-  color: #e84393;
+  color: #4d0202;
 }
 
 #menu-btn {
@@ -194,7 +194,7 @@ section {
   animation: fadeIn 0.4s linear 0.2s backwards;
 }
 .home .slide .content h3 {
-  color: #333;
+  color: #020000;
   text-transform: uppercase;
   padding: 1rem 0;
   font-size: 6rem;
@@ -214,7 +214,7 @@ section {
   font-size: 4rem;
   color: #333;
   border: 0.2rem solid #333;
-  background: #fff;
+  background: #fdfafa;
   border-radius: 0.5rem;
   text-align: center;
   cursor: pointer;
@@ -222,7 +222,7 @@ section {
 .home #next-slide:hover,
 .home #prev-slide:hover {
   background: #333;
-  color: #fff;
+  color: #080808;
 }
 .home #prev-slide {
   right: 9rem;
@@ -306,7 +306,7 @@ section {
 }
 .products .box-container .box .image .icons a:hover {
   background: #333;
-  color: #fff;
+  color: #530303;
 }
 .products .box-container .box .image img {
   width: 100%;
@@ -325,7 +325,7 @@ section {
 }
 .products .box-container .box .content .stars i {
   font-size: 1.4rem;
-  color: #e84393;
+  color: #5e0303;
 }
 .products .box-container .box .content .price {
   font-size: 2.2rem;
@@ -432,7 +432,7 @@ section {
 }
 .login-form form .flex a:hover,
 .register-form form .flex a:hover {
-  color: #e84393;
+  color: #4f0202;
 }
 .login-form form input[type=submit],
 .register-form form input[type=submit] {
@@ -441,7 +441,7 @@ section {
 }
 .login-form form input[type=submit]:hover,
 .register-form form input[type=submit]:hover {
-  background: #e84393;
+  background: #4e0101;
 }
 .login-form form .btn,
 .register-form form .btn {
@@ -557,11 +557,11 @@ section {
   color: #666;
 }
 .blogs .box-container .box .content .icons a:hover {
-  color: #e84393;
+  color: #580404;
 }
 .blogs .box-container .box .content .icons a i {
   padding-right: 0.5rem;
-  color: #e84393;
+  color: #480202;
 }
 
 
@@ -589,7 +589,7 @@ section {
   color: #666;
 }
 .shopping-cart .box-container .box .fa-times:hover {
-  color: #e84393;
+  color: #490303;
 }
 .shopping-cart .box-container .box img {
   height: 10rem;
@@ -637,7 +637,7 @@ section {
   color: #333;
 }
 .shopping-cart .cart-total h3 span {
-  color: #e84393;
+  color: #510303;
 }
 
 
@@ -648,7 +648,7 @@ section {
 }
 .footer .box-container .box h3 {
   font-size: 2.2rem;
-  color: #333;
+  color: #010000;
   padding: 1rem 0;
 }
 .footer .box-container .box a {
@@ -658,13 +658,13 @@ section {
   padding: 1rem 0;
 }
 .footer .box-container .box a:hover {
-  color: #e84393;
+  color: #460202;
 }
 .footer .box-container .box a:hover i {
   padding-right: 2rem;
 }
 .footer .box-container .box a i {
-  color: #e84393;
+  color: #4d0101;
   padding-right: 0.5rem;
 }
 .footer .box-container .box p {
@@ -676,7 +676,7 @@ section {
   width: 100%;
   padding: 1rem 1.2rem;
   border-radius: 0.5rem;
-  background: #eee;
+  background: #f9f2f2;
   font-size: 1.6rem;
   text-transform: none;
   margin: 0.5rem 0;
@@ -691,7 +691,7 @@ section {
   border-top: 0.2rem solid #333;
 }
 .footer .credits span {
-  color: #e84393;
+  color: #4e0202;
 }
 
 
@@ -721,7 +721,7 @@ section {
     top: 99%;
     left: 0;
     right: 0;
-    background: #fff;
+    background: #ffffff;
     clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
   }
   .header .navbar.active {
@@ -758,3 +758,8 @@ section {
 */
 
 /*# sourceMappingURL=style.css.map */
+/* style.css */
+
+/* style.css */
+/* style.css */
+
